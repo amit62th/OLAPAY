@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">PAYOLA</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_deposit">Deposit</string>
+    <string name="nav_withdraw">Withdraw</string>
+    <string name="nav_team">Team</string>
+    <string name="nav_profile">Profile</string>
+    <string name="telegram_handle">\@Datasalingapp</string>
+    <string name="reward_terms_disclaimer">Eligible purchase reward of 8% applies to verified plan activations upon qualifying cycle completion. Rewards are promotional rebates, not guaranteed investment returns or deposit interest.</string>
+    <string name="privacy_policy_title">Privacy &amp; Data Protection Policy</string>
+    <string name="support_cta_telegram">Open Telegram</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "PAYOLA",
+  "description": "Mobile finance and purchase rewards platform with verified UPI payments, withdrawal reviews, referral tracking, and owner-only admin controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
